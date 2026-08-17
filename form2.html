@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Course Registration Form</h1>
+
+    <form action="server.html" method="get" autocomplete="on">
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label for="name">First Name</label>
+            <input id="name" type="text" placeholder="ex:irfan"
+                maxlength="15" minlength="5" required>
+            <br><br>
+
+            <label for="">Sur Name</label>
+            <input type="text" name="Name">
+            <br><br>
+
+            <label for="">Mobile Number</label>
+            <input type="tel" name="Mobile">
+            <br><br>
+
+            <label for="">Email</label>
+            <input type="email" required>
+            <br><br>
+
+            <label for="">Password</label>
+            <input type="password">
+            <br><br>
+
+            <label for="">Confirm Password</label>
+            <input type="password">
+            <br><br>
+
+            <label for="">Date of Birth</label>
+            <input type="date">
+            <br><br>
+
+            <label for="">Age</label>
+            <input type="number" min="18" max="60">
+            <br><br>
+
+            <label for="">Gender</label><br>
+
+            <input name="Gender" type="radio" value="M">
+            <label>Male</label>
+
+            <input name="Gender" type="radio" value="Female" checked>
+            <label>Female</label>
+
+            <input name="Gender" type="radio" value="O">
+            <label>Others</label>
+
+            <br><br>
+
+            <label for="">Select Country</label>
+
+            <select name="" id="">
+                <option value="">India</option>
+                <option value="">USA</option>
+                <option value="">UAE</option>
+                <option value="" disabled>Pakistan</option>
+                <option value="">Thailand</option>
+                <option value="">Russia</option>
+                <option value="">Germany</option>
+                <option value="">Canada</option>
+                <option value="">Nepal</option>
+                <option value="">London</option>
+            </select>
+
+            <br><br>
+
+            <label for="">Upload Picture</label>
+            <input type="file">
+
+        </fieldset>
+
+        <br>
+
+        <button type="reset">Clear</button>
+
+        <br><br>
+
+        <fieldset>
+
+            <legend>Course Details</legend>
+
+            <label for="">Select Course</label>
+
+            <select name="course" id="">
+                <option value="JFS">Java Full Stack</option>
+                <option value="PFS">Python Full Stack</option>
+                <option value="DA">Data Analysis</option>
+                <option value="ML">Machine Learning</option>
+                <option value="DEV">DevOps</option>
+            </select>
+
+            <br><br>
+
+            <label>Delivery Mode</label><br>
+
+            <input type="checkbox">
+            <label>Online Mode</label>
+
+            <input type="checkbox">
+            <label>Offline Mode</label>
+
+            <br><br>
+
+            <label>Comments</label><br>
+
+            <textarea rows="10" cols="40"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit">
+
+    </form>
+
+</body>
+</html>
